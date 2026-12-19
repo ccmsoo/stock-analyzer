@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:42:39",
-  "total": 443,
+  "generated_at": "2026-12-19T15:58:58",
+  "total": 441,
   "new_today": 0,
   "alerts": [
     {
@@ -8324,44 +8324,6 @@
       "signal_confidence": "medium",
       "signal_main_theme": "2차전지/배터리 소재",
       "matched_at": "2026-11-19T19:00:28"
-    },
-    {
-      "ticker": "115610",
-      "name": "이미지스",
-      "sosok": "",
-      "report_name": "단일판매ㆍ공급계약체결",
-      "submitter": "이미지스",
-      "submitted_at": "2026.11.19",
-      "time": "10:40",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119900126",
-      "rcp_no": "20261119900126",
-      "category": "수주/계약",
-      "score": 85,
-      "current_price": 1162,
-      "today_change_pct": 5.37,
-      "signal_last_seen": "20260609",
-      "signal_confidence": "medium",
-      "signal_main_theme": "반도체·광전자(섹터·테마성 랠리)",
-      "matched_at": "2026-11-19T11:00:04"
-    },
-    {
-      "ticker": "112610",
-      "name": "씨에스윈드",
-      "sosok": "",
-      "report_name": "단일판매ㆍ공급계약체결",
-      "submitter": "씨에스윈드",
-      "submitted_at": "2026.11.19",
-      "time": "10:08",
-      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119800079",
-      "rcp_no": "20261119800079",
-      "category": "수주/계약",
-      "score": 85,
-      "current_price": 40850,
-      "today_change_pct": 0.37,
-      "signal_last_seen": "20260616",
-      "signal_confidence": "high",
-      "signal_main_theme": "정책/규제(재생에너지)",
-      "matched_at": "2026-11-19T11:00:05"
     },
     {
       "ticker": "095340",
