@@ -1,8 +1,27 @@
 {
-  "generated_at": "2026-12-22T18:49:17",
-  "total": 457,
-  "new_today": 34,
+  "generated_at": "2026-12-23T02:19:56",
+  "total": 458,
+  "new_today": 1,
   "alerts": [
+    {
+      "ticker": "357880",
+      "name": "SKAI",
+      "sosok": "",
+      "report_name": "주요사항보고서(유형자산양수결정)",
+      "submitter": "SKAI",
+      "submitted_at": "2026.12.23",
+      "time": "18:55",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000670",
+      "rcp_no": "20261222000670",
+      "category": "투자/시설",
+      "score": 70,
+      "current_price": 1157,
+      "today_change_pct": 2.36,
+      "signal_last_seen": "20260519",
+      "signal_confidence": "medium",
+      "signal_main_theme": "인공지능/AI 솔루션",
+      "matched_at": "2026-12-23T02:19:56"
+    },
     {
       "ticker": "354200",
       "name": "엔젠바이오",
