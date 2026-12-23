@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T17:57:24",
-  "total": 477,
-  "new_today": 25,
+  "generated_at": "2026-12-24T01:14:30",
+  "total": 479,
+  "new_today": 2,
   "alerts": [
     {
       "ticker": "357880",
@@ -21,6 +21,44 @@
       "signal_confidence": "medium",
       "signal_main_theme": "인공지능/AI 솔루션",
       "matched_at": "2026-12-23T02:19:56"
+    },
+    {
+      "ticker": "000720",
+      "name": "현대건설",
+      "sosok": "",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+      "submitter": "현대건설",
+      "submitted_at": "2026.12.23",
+      "time": "18:06",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800897",
+      "rcp_no": "20261223800897",
+      "category": "수주/계약",
+      "score": 85,
+      "current_price": 92000,
+      "today_change_pct": 9.26,
+      "signal_last_seen": "20260819",
+      "signal_confidence": "high",
+      "signal_main_theme": "정책/수주(원전·플랜트)",
+      "matched_at": "2026-12-24T01:14:30"
+    },
+    {
+      "ticker": "000210",
+      "name": "DL",
+      "sosok": "",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+      "submitter": "DL",
+      "submitted_at": "2026.12.23",
+      "time": "17:58",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800890",
+      "rcp_no": "20261223800890",
+      "category": "수주/계약",
+      "score": 85,
+      "current_price": 47400,
+      "today_change_pct": 1.5,
+      "signal_last_seen": "20260903",
+      "signal_confidence": "high",
+      "signal_main_theme": "정책/인사·지배구조(건설업)",
+      "matched_at": "2026-12-24T01:14:30"
     },
     {
       "ticker": "375500",
