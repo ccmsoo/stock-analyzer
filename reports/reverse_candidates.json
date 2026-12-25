@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:14:47",
+  "generated_at": "2026-12-25T23:10:31",
   "reference_date": "20260909",
   "themes": [
     {
@@ -15361,7 +15361,7 @@
       ]
     },
     {
-      "keyword": "열관리",
+      "keyword": "내재화",
       "risen_members": [
         {
           "ticker": "033790",
@@ -15371,17 +15371,17 @@
           "confidence": "high"
         },
         {
-          "ticker": "107640",
-          "name": "한중엔시에스",
-          "change_pct": 16.36,
-          "specific_signal": "800억 규모 신종자본 조달 계획 및 'ESS 전환' 전략(미국 시장 확장)·메인비즈협회 경영혁신 대상 선정으로 IR·투자 가시성 제고",
-          "confidence": "high"
-        },
-        {
           "ticker": "161000",
           "name": "애경케미칼",
           "change_pct": 8.04,
           "specific_signal": "하드카본(음극재) 중심 차세대 소재 내재화 기대 및 전해액·양극재·열관리 소재 내재화 긍정 보도",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "464080",
+          "name": "에스오에스랩",
+          "change_pct": 18.19,
+          "specific_signal": "피지컬 AI 고도화 MOU(스페이스에이아이) 및 LiDAR/SPAD 센서 내재화·엔비디아 파트너 등재 관련 호재",
           "confidence": "medium"
         }
       ],
@@ -15417,7 +15417,7 @@
       ]
     },
     {
-      "keyword": "내재화",
+      "keyword": "열관리",
       "risen_members": [
         {
           "ticker": "033790",
@@ -15427,17 +15427,17 @@
           "confidence": "high"
         },
         {
+          "ticker": "107640",
+          "name": "한중엔시에스",
+          "change_pct": 16.36,
+          "specific_signal": "800억 규모 신종자본 조달 계획 및 'ESS 전환' 전략(미국 시장 확장)·메인비즈협회 경영혁신 대상 선정으로 IR·투자 가시성 제고",
+          "confidence": "high"
+        },
+        {
           "ticker": "161000",
           "name": "애경케미칼",
           "change_pct": 8.04,
           "specific_signal": "하드카본(음극재) 중심 차세대 소재 내재화 기대 및 전해액·양극재·열관리 소재 내재화 긍정 보도",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "464080",
-          "name": "에스오에스랩",
-          "change_pct": 18.19,
-          "specific_signal": "피지컬 AI 고도화 MOU(스페이스에이아이) 및 LiDAR/SPAD 센서 내재화·엔비디아 파트너 등재 관련 호재",
           "confidence": "medium"
         }
       ],
@@ -19470,62 +19470,6 @@
       ]
     },
     {
-      "keyword": "보통주",
-      "risen_members": [
-        {
-          "ticker": "000155",
-          "name": "두산우",
-          "change_pct": 6.97,
-          "specific_signal": "언론 보도로 우선주 할인율(보통주 대비 약 45% 저평가) 부각 → 우선주 재평가 수요 유입",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "000545",
-          "name": "흥국화재우",
-          "change_pct": 9.01,
-          "specific_signal": "우선주-보통주 가격괴리율 확대 및 '단일가매매' 논의로 우선주에 수급 쏠림(우선주 거래 집중)",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "012205",
-          "name": "계양전기우",
-          "change_pct": 8.41,
-          "specific_signal": "시장 변동성 속 '우선주 대피 수요' 확대(우선주 상대적 안전자산 선호로 거래·수급 집중)",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "049120",
-          "name": "파인디앤씨",
-          "change_pct": 29.89,
-          "specific_signal": "계열사(파인엠텍)의 보통주 공개매수 공시 — 주당 3,500원, 60만주(지분 5.66%)로 CB 오버행 선제 차단",
-          "confidence": "high"
-        },
-        {
-          "ticker": "476830",
-          "name": "알지노믹스",
-          "change_pct": 14.43,
-          "specific_signal": "보통주 1주당 1주 100% 무상증자 결정(주주친화·유동성 확대)",
-          "confidence": "high"
-        }
-      ],
-      "candidates": [
-        {
-          "code": "005385",
-          "name": "현대차우",
-          "market": "KOSPI",
-          "marcap": 3702207897700,
-          "last_close": 186400,
-          "last_change_pct": -0.05,
-          "avg_abs_change_5d": 1.18,
-          "avg_value_5d_eok": 72.1,
-          "vol_surge": 0.51,
-          "value_surge": 0.48,
-          "close_5d_return": 0.87,
-          "risk_score": 0.61
-        }
-      ]
-    },
-    {
       "keyword": "우선주",
       "risen_members": [
         {
@@ -19562,6 +19506,62 @@
           "change_pct": 8.41,
           "specific_signal": "시장 변동성 속 '우선주 대피 수요' 확대(우선주 상대적 안전자산 선호로 거래·수급 집중)",
           "confidence": "medium"
+        }
+      ],
+      "candidates": [
+        {
+          "code": "005385",
+          "name": "현대차우",
+          "market": "KOSPI",
+          "marcap": 3702207897700,
+          "last_close": 186400,
+          "last_change_pct": -0.05,
+          "avg_abs_change_5d": 1.18,
+          "avg_value_5d_eok": 72.1,
+          "vol_surge": 0.51,
+          "value_surge": 0.48,
+          "close_5d_return": 0.87,
+          "risk_score": 0.61
+        }
+      ]
+    },
+    {
+      "keyword": "보통주",
+      "risen_members": [
+        {
+          "ticker": "000155",
+          "name": "두산우",
+          "change_pct": 6.97,
+          "specific_signal": "언론 보도로 우선주 할인율(보통주 대비 약 45% 저평가) 부각 → 우선주 재평가 수요 유입",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "000545",
+          "name": "흥국화재우",
+          "change_pct": 9.01,
+          "specific_signal": "우선주-보통주 가격괴리율 확대 및 '단일가매매' 논의로 우선주에 수급 쏠림(우선주 거래 집중)",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "012205",
+          "name": "계양전기우",
+          "change_pct": 8.41,
+          "specific_signal": "시장 변동성 속 '우선주 대피 수요' 확대(우선주 상대적 안전자산 선호로 거래·수급 집중)",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "049120",
+          "name": "파인디앤씨",
+          "change_pct": 29.89,
+          "specific_signal": "계열사(파인엠텍)의 보통주 공개매수 공시 — 주당 3,500원, 60만주(지분 5.66%)로 CB 오버행 선제 차단",
+          "confidence": "high"
+        },
+        {
+          "ticker": "476830",
+          "name": "알지노믹스",
+          "change_pct": 14.43,
+          "specific_signal": "보통주 1주당 1주 100% 무상증자 결정(주주친화·유동성 확대)",
+          "confidence": "high"
         }
       ],
       "candidates": [
@@ -20086,62 +20086,6 @@
       ]
     },
     {
-      "keyword": "재생에너지",
-      "risen_members": [
-        {
-          "ticker": "103590",
-          "name": "일진전기",
-          "change_pct": 8.53,
-          "specific_signal": "미국의 중국산 전력장비 배제(외산 장비 퇴출) 정책으로 국내 전력기기·변압기·전선 공급 확대 기대",
-          "confidence": "high"
-        },
-        {
-          "ticker": "112610",
-          "name": "씨에스윈드",
-          "change_pct": 29.83,
-          "specific_signal": "미국의 풍력발전 규제(금지) 완화·효력 상실 기대",
-          "confidence": "high"
-        },
-        {
-          "ticker": "229640",
-          "name": "LS에코에너지",
-          "change_pct": 9.38,
-          "specific_signal": "미국 대통령의 '외국산 전력장비 금지' 행정명령(탈중국화) — 북미 전력망·전력기기 공급망에서 국내 업체 수혜 기대",
-          "confidence": "high"
-        },
-        {
-          "ticker": "297090",
-          "name": "씨에스베어링",
-          "change_pct": 29.79,
-          "specific_signal": "미국의 풍력발전 규제 완화 기대(트럼프 행정부 관련 규제 후퇴 보도)로 씨에스윈드 등 풍력 관련주 강세·동반 급등",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "372800",
-          "name": "아이티아이즈",
-          "change_pct": 11.19,
-          "specific_signal": "VPP(가상발전소) 기반 재생에너지 전력거래·제어 플랫폼 'EmpoGRID' 출시",
-          "confidence": "high"
-        }
-      ],
-      "candidates": [
-        {
-          "code": "015760",
-          "name": "한국전력",
-          "market": "KOSPI",
-          "marcap": 17621913913650,
-          "last_close": 33750,
-          "last_change_pct": -1.03,
-          "avg_abs_change_5d": 2.36,
-          "avg_value_5d_eok": 729.1,
-          "vol_surge": 1.04,
-          "value_surge": 1.05,
-          "close_5d_return": 4.01,
-          "risk_score": 2.66
-        }
-      ]
-    },
-    {
       "keyword": "전력기기",
       "risen_members": [
         {
@@ -20194,6 +20138,62 @@
           "value_surge": 1.19,
           "close_5d_return": 10.2,
           "risk_score": 4.67
+        }
+      ]
+    },
+    {
+      "keyword": "재생에너지",
+      "risen_members": [
+        {
+          "ticker": "103590",
+          "name": "일진전기",
+          "change_pct": 8.53,
+          "specific_signal": "미국의 중국산 전력장비 배제(외산 장비 퇴출) 정책으로 국내 전력기기·변압기·전선 공급 확대 기대",
+          "confidence": "high"
+        },
+        {
+          "ticker": "112610",
+          "name": "씨에스윈드",
+          "change_pct": 29.83,
+          "specific_signal": "미국의 풍력발전 규제(금지) 완화·효력 상실 기대",
+          "confidence": "high"
+        },
+        {
+          "ticker": "229640",
+          "name": "LS에코에너지",
+          "change_pct": 9.38,
+          "specific_signal": "미국 대통령의 '외국산 전력장비 금지' 행정명령(탈중국화) — 북미 전력망·전력기기 공급망에서 국내 업체 수혜 기대",
+          "confidence": "high"
+        },
+        {
+          "ticker": "297090",
+          "name": "씨에스베어링",
+          "change_pct": 29.79,
+          "specific_signal": "미국의 풍력발전 규제 완화 기대(트럼프 행정부 관련 규제 후퇴 보도)로 씨에스윈드 등 풍력 관련주 강세·동반 급등",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "372800",
+          "name": "아이티아이즈",
+          "change_pct": 11.19,
+          "specific_signal": "VPP(가상발전소) 기반 재생에너지 전력거래·제어 플랫폼 'EmpoGRID' 출시",
+          "confidence": "high"
+        }
+      ],
+      "candidates": [
+        {
+          "code": "015760",
+          "name": "한국전력",
+          "market": "KOSPI",
+          "marcap": 17621913913650,
+          "last_close": 33750,
+          "last_change_pct": -1.03,
+          "avg_abs_change_5d": 2.36,
+          "avg_value_5d_eok": 729.1,
+          "vol_surge": 1.04,
+          "value_surge": 1.05,
+          "close_5d_return": 4.01,
+          "risk_score": 2.66
         }
       ]
     },
@@ -22984,41 +22984,6 @@
       ]
     },
     {
-      "keyword": "이미지",
-      "risen_members": [
-        {
-          "ticker": "443670",
-          "name": "에스피소프트",
-          "change_pct": 13.87,
-          "specific_signal": "구글 워크스페이스 파트너 자격 확보로 기업용 협업 솔루션 영업 채널·신뢰도 확충",
-          "confidence": "high"
-        },
-        {
-          "ticker": "900140",
-          "name": "엘브이엠씨홀딩스",
-          "change_pct": 9.82,
-          "specific_signal": "대한민국 최고의 경영대상 수상",
-          "confidence": "medium"
-        }
-      ],
-      "candidates": [
-        {
-          "code": "047560",
-          "name": "이스트소프트",
-          "market": "KOSDAQ",
-          "marcap": 101429097660,
-          "last_close": 7810,
-          "last_change_pct": 0.9,
-          "avg_abs_change_5d": 2.37,
-          "avg_value_5d_eok": 2.1,
-          "vol_surge": 0.69,
-          "value_surge": 0.65,
-          "close_5d_return": 9.23,
-          "risk_score": 1.94
-        }
-      ]
-    },
-    {
       "keyword": "대한민국",
       "risen_members": [
         {
@@ -23050,6 +23015,41 @@
           "value_surge": 0.51,
           "close_5d_return": -7.07,
           "risk_score": 1.03
+        }
+      ]
+    },
+    {
+      "keyword": "이미지",
+      "risen_members": [
+        {
+          "ticker": "443670",
+          "name": "에스피소프트",
+          "change_pct": 13.87,
+          "specific_signal": "구글 워크스페이스 파트너 자격 확보로 기업용 협업 솔루션 영업 채널·신뢰도 확충",
+          "confidence": "high"
+        },
+        {
+          "ticker": "900140",
+          "name": "엘브이엠씨홀딩스",
+          "change_pct": 9.82,
+          "specific_signal": "대한민국 최고의 경영대상 수상",
+          "confidence": "medium"
+        }
+      ],
+      "candidates": [
+        {
+          "code": "047560",
+          "name": "이스트소프트",
+          "market": "KOSDAQ",
+          "marcap": 101429097660,
+          "last_close": 7810,
+          "last_change_pct": 0.9,
+          "avg_abs_change_5d": 2.37,
+          "avg_value_5d_eok": 2.1,
+          "vol_surge": 0.69,
+          "value_surge": 0.65,
+          "close_5d_return": 9.23,
+          "risk_score": 1.94
         }
       ]
     },
@@ -24034,7 +24034,7 @@
       ]
     },
     {
-      "keyword": "식약처의",
+      "keyword": "재검토",
       "risen_members": [
         {
           "ticker": "007390",
@@ -24044,11 +24044,11 @@
           "confidence": "high"
         },
         {
-          "ticker": "166480",
-          "name": "코아스템켐온",
-          "change_pct": 29.93,
-          "specific_signal": "식약처의 '뉴로나타-알' 조건부 품목허가(품목허가 변경) — 루게릭병(ALS) 적응증 관련 세계 최초 사례 보도",
-          "confidence": "high"
+          "ticker": "046210",
+          "name": "HLB파나진",
+          "change_pct": 30.0,
+          "specific_signal": "리보세라닙에 대한 'FDA 보류(허가 불발) 사유 일부 해소' 주장(시장에 확산)으로 허가 재검토·우려 완화 기대",
+          "confidence": "medium"
         }
       ],
       "candidates": [
@@ -24069,7 +24069,7 @@
       ]
     },
     {
-      "keyword": "재검토",
+      "keyword": "식약처의",
       "risen_members": [
         {
           "ticker": "007390",
@@ -24079,11 +24079,11 @@
           "confidence": "high"
         },
         {
-          "ticker": "046210",
-          "name": "HLB파나진",
-          "change_pct": 30.0,
-          "specific_signal": "리보세라닙에 대한 'FDA 보류(허가 불발) 사유 일부 해소' 주장(시장에 확산)으로 허가 재검토·우려 완화 기대",
-          "confidence": "medium"
+          "ticker": "166480",
+          "name": "코아스템켐온",
+          "change_pct": 29.93,
+          "specific_signal": "식약처의 '뉴로나타-알' 조건부 품목허가(품목허가 변경) — 루게릭병(ALS) 적응증 관련 세계 최초 사례 보도",
+          "confidence": "high"
         }
       ],
       "candidates": [
@@ -24944,7 +24944,7 @@
       ]
     },
     {
-      "keyword": "편의점",
+      "keyword": "가맹점",
       "risen_members": [
         {
           "ticker": "007070",
@@ -24954,10 +24954,10 @@
           "confidence": "high"
         },
         {
-          "ticker": "439090",
-          "name": "마녀공장",
-          "change_pct": 12.28,
-          "specific_signal": "100억 규모 자사주 취득 신탁계약 공시(주주환원 기대)",
+          "ticker": "148250",
+          "name": "알엔투테크놀로지",
+          "change_pct": 13.03,
+          "specific_signal": "스테이블코인 기반 관광바우처 글로벌 결제 POC 추진 및 美 디지털자산 법인 설립",
           "confidence": "high"
         }
       ],
@@ -24979,7 +24979,7 @@
       ]
     },
     {
-      "keyword": "가맹점",
+      "keyword": "편의점",
       "risen_members": [
         {
           "ticker": "007070",
@@ -24989,10 +24989,10 @@
           "confidence": "high"
         },
         {
-          "ticker": "148250",
-          "name": "알엔투테크놀로지",
-          "change_pct": 13.03,
-          "specific_signal": "스테이블코인 기반 관광바우처 글로벌 결제 POC 추진 및 美 디지털자산 법인 설립",
+          "ticker": "439090",
+          "name": "마녀공장",
+          "change_pct": 12.28,
+          "specific_signal": "100억 규모 자사주 취득 신탁계약 공시(주주환원 기대)",
           "confidence": "high"
         }
       ],
@@ -25469,14 +25469,14 @@
       ]
     },
     {
-      "keyword": "해외진출",
+      "keyword": "생산성",
       "risen_members": [
         {
-          "ticker": "001250",
-          "name": "GS글로벌",
-          "change_pct": 14.17,
-          "specific_signal": "일본 편집숍 '코스메키친' 입점 — K-뷰티 브랜드 3종 현지 공급(일본 유통 진출)",
-          "confidence": "high"
+          "ticker": "051910",
+          "name": "LG화학",
+          "change_pct": 6.69,
+          "specific_signal": "시장 수급·모멘텀 회복(원통형 캔 수요) 및 LG화학의 IT소재·석유화학 사업 성장 재가동 기사들이 겹치며 수급·밸류 재평가",
+          "confidence": "medium"
         },
         {
           "ticker": "109670",
@@ -25504,14 +25504,14 @@
       ]
     },
     {
-      "keyword": "생산성",
+      "keyword": "해외진출",
       "risen_members": [
         {
-          "ticker": "051910",
-          "name": "LG화학",
-          "change_pct": 6.69,
-          "specific_signal": "시장 수급·모멘텀 회복(원통형 캔 수요) 및 LG화학의 IT소재·석유화학 사업 성장 재가동 기사들이 겹치며 수급·밸류 재평가",
-          "confidence": "medium"
+          "ticker": "001250",
+          "name": "GS글로벌",
+          "change_pct": 14.17,
+          "specific_signal": "일본 편집숍 '코스메키친' 입점 — K-뷰티 브랜드 3종 현지 공급(일본 유통 진출)",
+          "confidence": "high"
         },
         {
           "ticker": "109670",
