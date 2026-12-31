@@ -1,8 +1,27 @@
 {
-  "generated_at": "2026-12-31T17:51:46",
-  "total": 546,
-  "new_today": 26,
+  "generated_at": "2027-01-01T01:54:51",
+  "total": 547,
+  "new_today": 1,
   "alerts": [
+    {
+      "ticker": "010960",
+      "name": "삼호개발",
+      "sosok": "",
+      "report_name": "[기재정정]단일판매ㆍ공급계약체결",
+      "submitter": "삼호개발",
+      "submitted_at": "2026.12.31",
+      "time": "18:55",
+      "dart_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800805",
+      "rcp_no": "20261231800805",
+      "category": "수주/계약",
+      "score": 85,
+      "current_price": 3140,
+      "today_change_pct": 0.16,
+      "signal_last_seen": "20260706",
+      "signal_confidence": "high",
+      "signal_main_theme": "건설/토목",
+      "matched_at": "2027-01-01T01:54:51"
+    },
     {
       "ticker": "357880",
       "name": "SKAI",
