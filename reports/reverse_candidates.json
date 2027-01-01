@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:47:55",
+  "generated_at": "2027-01-02T00:15:04",
   "reference_date": "20260909",
   "themes": [
     {
@@ -8893,125 +8893,6 @@
       ]
     },
     {
-      "keyword": "MOU",
-      "risen_members": [
-        {
-          "ticker": "010140",
-          "name": "삼성중공업",
-          "change_pct": 8.58,
-          "specific_signal": "부산 R&D센터 확장 이전 MOU(86억원 투자·신규채용) 및 서울대와 '미래선박기술 글로벌협력센터' 개관(연구·설계 역량 강화)",
-          "confidence": "high"
-        },
-        {
-          "ticker": "010820",
-          "name": "퍼스텍",
-          "change_pct": 9.81,
-          "specific_signal": "중동 '종전' 합의(혹은 MOU)로 인한 재건(재건축·재건설) 수주 기대감 시장 반응",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "044820",
-          "name": "코스맥스비티아이",
-          "change_pct": 7.63,
-          "specific_signal": "현대홈쇼핑과 AI 기반 '초개인화' 맞춤형 화장품 공동개발(MOU)·코아시스 입점 스킨케어 공동 개발",
-          "confidence": "high"
-        },
-        {
-          "ticker": "066575",
-          "name": "LG전자우",
-          "change_pct": 29.99,
-          "specific_signal": "젠슨 황 방한 기대감(엔비디아 CEO 방한설)으로 AI협력·파트너십 기대가 부각되며 LG그룹주에 수급 집중",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "083650",
-          "name": "비에이치아이",
-          "change_pct": 30.0,
-          "specific_signal": "ETF 리밸런싱(원전·발전 섹터 동시호가 대량매수)으로 인한 장 마감 직전 상한가",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "133820",
-          "name": "화인베스틸",
-          "change_pct": 2.92,
-          "specific_signal": "포스코와 특수강 사업 협력 MOU 체결",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "218150",
-          "name": "미래생명자원",
-          "change_pct": 29.8,
-          "specific_signal": "정부의 '그린바이오' 산업 중장기 로드맵(2031년 10조원·매출 100억 기업 300개 육성) 발표로 관련주 동반 상승",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "303030",
-          "name": "지니틱스",
-          "change_pct": 15.03,
-          "specific_signal": "웨러러블 OLED용 TDDI(터치+디스플레이 드라이버 통합) 공동개발 MOU(중국 반도체사와)",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "357880",
-          "name": "SKAI",
-          "change_pct": 13.22,
-          "specific_signal": "블루포지와 전략적 파트너십으로 'AI 바이브코딩 플랫폼' 공동 발표(및 성균관대와 에이전틱 AI MOU)",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "464080",
-          "name": "에스오에스랩",
-          "change_pct": 18.19,
-          "specific_signal": "피지컬 AI 고도화 MOU(스페이스에이아이) 및 LiDAR/SPAD 센서 내재화·엔비디아 파트너 등재 관련 호재",
-          "confidence": "medium"
-        }
-      ],
-      "candidates": [
-        {
-          "code": "042660",
-          "name": "한화오션",
-          "market": "KOSPI",
-          "marcap": 16209268542600,
-          "last_close": 88100,
-          "last_change_pct": 2.32,
-          "avg_abs_change_5d": 2.02,
-          "avg_value_5d_eok": 626.7,
-          "vol_surge": 0.85,
-          "value_surge": 0.83,
-          "close_5d_return": 1.85,
-          "risk_score": 1.77
-        },
-        {
-          "code": "241710",
-          "name": "코스메카코리아",
-          "market": "KOSDAQ",
-          "marcap": 1215384000000,
-          "last_close": 123600,
-          "last_change_pct": -1.98,
-          "avg_abs_change_5d": 2.46,
-          "avg_value_5d_eok": 142.9,
-          "vol_surge": 0.55,
-          "value_surge": 0.54,
-          "close_5d_return": -7.9,
-          "risk_score": 1.35
-        },
-        {
-          "code": "347860",
-          "name": "알체라",
-          "market": "KOSDAQ",
-          "marcap": 62345243913,
-          "last_close": 1319,
-          "last_change_pct": 1.7,
-          "avg_abs_change_5d": 1.57,
-          "avg_value_5d_eok": 1.0,
-          "vol_surge": 0.43,
-          "value_surge": 0.41,
-          "close_5d_return": 6.8,
-          "risk_score": 0.77
-        }
-      ]
-    },
-    {
       "keyword": "파트너십",
       "risen_members": [
         {
@@ -9113,6 +8994,125 @@
           "value_surge": 0.69,
           "close_5d_return": 0.63,
           "risk_score": 1.03
+        },
+        {
+          "code": "347860",
+          "name": "알체라",
+          "market": "KOSDAQ",
+          "marcap": 62345243913,
+          "last_close": 1319,
+          "last_change_pct": 1.7,
+          "avg_abs_change_5d": 1.57,
+          "avg_value_5d_eok": 1.0,
+          "vol_surge": 0.43,
+          "value_surge": 0.41,
+          "close_5d_return": 6.8,
+          "risk_score": 0.77
+        }
+      ]
+    },
+    {
+      "keyword": "MOU",
+      "risen_members": [
+        {
+          "ticker": "010140",
+          "name": "삼성중공업",
+          "change_pct": 8.58,
+          "specific_signal": "부산 R&D센터 확장 이전 MOU(86억원 투자·신규채용) 및 서울대와 '미래선박기술 글로벌협력센터' 개관(연구·설계 역량 강화)",
+          "confidence": "high"
+        },
+        {
+          "ticker": "010820",
+          "name": "퍼스텍",
+          "change_pct": 9.81,
+          "specific_signal": "중동 '종전' 합의(혹은 MOU)로 인한 재건(재건축·재건설) 수주 기대감 시장 반응",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "044820",
+          "name": "코스맥스비티아이",
+          "change_pct": 7.63,
+          "specific_signal": "현대홈쇼핑과 AI 기반 '초개인화' 맞춤형 화장품 공동개발(MOU)·코아시스 입점 스킨케어 공동 개발",
+          "confidence": "high"
+        },
+        {
+          "ticker": "066575",
+          "name": "LG전자우",
+          "change_pct": 29.99,
+          "specific_signal": "젠슨 황 방한 기대감(엔비디아 CEO 방한설)으로 AI협력·파트너십 기대가 부각되며 LG그룹주에 수급 집중",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "083650",
+          "name": "비에이치아이",
+          "change_pct": 30.0,
+          "specific_signal": "ETF 리밸런싱(원전·발전 섹터 동시호가 대량매수)으로 인한 장 마감 직전 상한가",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "133820",
+          "name": "화인베스틸",
+          "change_pct": 2.92,
+          "specific_signal": "포스코와 특수강 사업 협력 MOU 체결",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "218150",
+          "name": "미래생명자원",
+          "change_pct": 29.8,
+          "specific_signal": "정부의 '그린바이오' 산업 중장기 로드맵(2031년 10조원·매출 100억 기업 300개 육성) 발표로 관련주 동반 상승",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "303030",
+          "name": "지니틱스",
+          "change_pct": 15.03,
+          "specific_signal": "웨러러블 OLED용 TDDI(터치+디스플레이 드라이버 통합) 공동개발 MOU(중국 반도체사와)",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "357880",
+          "name": "SKAI",
+          "change_pct": 13.22,
+          "specific_signal": "블루포지와 전략적 파트너십으로 'AI 바이브코딩 플랫폼' 공동 발표(및 성균관대와 에이전틱 AI MOU)",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "464080",
+          "name": "에스오에스랩",
+          "change_pct": 18.19,
+          "specific_signal": "피지컬 AI 고도화 MOU(스페이스에이아이) 및 LiDAR/SPAD 센서 내재화·엔비디아 파트너 등재 관련 호재",
+          "confidence": "medium"
+        }
+      ],
+      "candidates": [
+        {
+          "code": "042660",
+          "name": "한화오션",
+          "market": "KOSPI",
+          "marcap": 16209268542600,
+          "last_close": 88100,
+          "last_change_pct": 2.32,
+          "avg_abs_change_5d": 2.02,
+          "avg_value_5d_eok": 626.7,
+          "vol_surge": 0.85,
+          "value_surge": 0.83,
+          "close_5d_return": 1.85,
+          "risk_score": 1.77
+        },
+        {
+          "code": "241710",
+          "name": "코스메카코리아",
+          "market": "KOSDAQ",
+          "marcap": 1215384000000,
+          "last_close": 123600,
+          "last_change_pct": -1.98,
+          "avg_abs_change_5d": 2.46,
+          "avg_value_5d_eok": 142.9,
+          "vol_surge": 0.55,
+          "value_surge": 0.54,
+          "close_5d_return": -7.9,
+          "risk_score": 1.35
         },
         {
           "code": "347860",
@@ -19470,62 +19470,6 @@
       ]
     },
     {
-      "keyword": "보통주",
-      "risen_members": [
-        {
-          "ticker": "000155",
-          "name": "두산우",
-          "change_pct": 6.97,
-          "specific_signal": "언론 보도로 우선주 할인율(보통주 대비 약 45% 저평가) 부각 → 우선주 재평가 수요 유입",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "000545",
-          "name": "흥국화재우",
-          "change_pct": 9.01,
-          "specific_signal": "우선주-보통주 가격괴리율 확대 및 '단일가매매' 논의로 우선주에 수급 쏠림(우선주 거래 집중)",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "012205",
-          "name": "계양전기우",
-          "change_pct": 8.41,
-          "specific_signal": "시장 변동성 속 '우선주 대피 수요' 확대(우선주 상대적 안전자산 선호로 거래·수급 집중)",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "049120",
-          "name": "파인디앤씨",
-          "change_pct": 29.89,
-          "specific_signal": "계열사(파인엠텍)의 보통주 공개매수 공시 — 주당 3,500원, 60만주(지분 5.66%)로 CB 오버행 선제 차단",
-          "confidence": "high"
-        },
-        {
-          "ticker": "476830",
-          "name": "알지노믹스",
-          "change_pct": 14.43,
-          "specific_signal": "보통주 1주당 1주 100% 무상증자 결정(주주친화·유동성 확대)",
-          "confidence": "high"
-        }
-      ],
-      "candidates": [
-        {
-          "code": "005385",
-          "name": "현대차우",
-          "market": "KOSPI",
-          "marcap": 3608567846000,
-          "last_close": 186400,
-          "last_change_pct": -0.05,
-          "avg_abs_change_5d": 1.18,
-          "avg_value_5d_eok": 72.1,
-          "vol_surge": 0.51,
-          "value_surge": 0.48,
-          "close_5d_return": 0.87,
-          "risk_score": 0.61
-        }
-      ]
-    },
-    {
       "keyword": "우선주",
       "risen_members": [
         {
@@ -19562,6 +19506,62 @@
           "change_pct": 8.41,
           "specific_signal": "시장 변동성 속 '우선주 대피 수요' 확대(우선주 상대적 안전자산 선호로 거래·수급 집중)",
           "confidence": "medium"
+        }
+      ],
+      "candidates": [
+        {
+          "code": "005385",
+          "name": "현대차우",
+          "market": "KOSPI",
+          "marcap": 3608567846000,
+          "last_close": 186400,
+          "last_change_pct": -0.05,
+          "avg_abs_change_5d": 1.18,
+          "avg_value_5d_eok": 72.1,
+          "vol_surge": 0.51,
+          "value_surge": 0.48,
+          "close_5d_return": 0.87,
+          "risk_score": 0.61
+        }
+      ]
+    },
+    {
+      "keyword": "보통주",
+      "risen_members": [
+        {
+          "ticker": "000155",
+          "name": "두산우",
+          "change_pct": 6.97,
+          "specific_signal": "언론 보도로 우선주 할인율(보통주 대비 약 45% 저평가) 부각 → 우선주 재평가 수요 유입",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "000545",
+          "name": "흥국화재우",
+          "change_pct": 9.01,
+          "specific_signal": "우선주-보통주 가격괴리율 확대 및 '단일가매매' 논의로 우선주에 수급 쏠림(우선주 거래 집중)",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "012205",
+          "name": "계양전기우",
+          "change_pct": 8.41,
+          "specific_signal": "시장 변동성 속 '우선주 대피 수요' 확대(우선주 상대적 안전자산 선호로 거래·수급 집중)",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "049120",
+          "name": "파인디앤씨",
+          "change_pct": 29.89,
+          "specific_signal": "계열사(파인엠텍)의 보통주 공개매수 공시 — 주당 3,500원, 60만주(지분 5.66%)로 CB 오버행 선제 차단",
+          "confidence": "high"
+        },
+        {
+          "ticker": "476830",
+          "name": "알지노믹스",
+          "change_pct": 14.43,
+          "specific_signal": "보통주 1주당 1주 100% 무상증자 결정(주주친화·유동성 확대)",
+          "confidence": "high"
         }
       ],
       "candidates": [
@@ -20086,62 +20086,6 @@
       ]
     },
     {
-      "keyword": "재생에너지",
-      "risen_members": [
-        {
-          "ticker": "103590",
-          "name": "일진전기",
-          "change_pct": 8.53,
-          "specific_signal": "미국의 중국산 전력장비 배제(외산 장비 퇴출) 정책으로 국내 전력기기·변압기·전선 공급 확대 기대",
-          "confidence": "high"
-        },
-        {
-          "ticker": "112610",
-          "name": "씨에스윈드",
-          "change_pct": 29.83,
-          "specific_signal": "미국의 풍력발전 규제(금지) 완화·효력 상실 기대",
-          "confidence": "high"
-        },
-        {
-          "ticker": "229640",
-          "name": "LS에코에너지",
-          "change_pct": 9.38,
-          "specific_signal": "미국 대통령의 '외국산 전력장비 금지' 행정명령(탈중국화) — 북미 전력망·전력기기 공급망에서 국내 업체 수혜 기대",
-          "confidence": "high"
-        },
-        {
-          "ticker": "297090",
-          "name": "씨에스베어링",
-          "change_pct": 29.79,
-          "specific_signal": "미국의 풍력발전 규제 완화 기대(트럼프 행정부 관련 규제 후퇴 보도)로 씨에스윈드 등 풍력 관련주 강세·동반 급등",
-          "confidence": "medium"
-        },
-        {
-          "ticker": "372800",
-          "name": "아이티아이즈",
-          "change_pct": 11.19,
-          "specific_signal": "VPP(가상발전소) 기반 재생에너지 전력거래·제어 플랫폼 'EmpoGRID' 출시",
-          "confidence": "high"
-        }
-      ],
-      "candidates": [
-        {
-          "code": "015760",
-          "name": "한국전력",
-          "market": "KOSPI",
-          "marcap": 17461422894400,
-          "last_close": 33750,
-          "last_change_pct": -1.03,
-          "avg_abs_change_5d": 2.36,
-          "avg_value_5d_eok": 729.1,
-          "vol_surge": 1.04,
-          "value_surge": 1.05,
-          "close_5d_return": 4.01,
-          "risk_score": 2.66
-        }
-      ]
-    },
-    {
       "keyword": "전력기기",
       "risen_members": [
         {
@@ -20194,6 +20138,62 @@
           "value_surge": 1.19,
           "close_5d_return": 10.2,
           "risk_score": 4.67
+        }
+      ]
+    },
+    {
+      "keyword": "재생에너지",
+      "risen_members": [
+        {
+          "ticker": "103590",
+          "name": "일진전기",
+          "change_pct": 8.53,
+          "specific_signal": "미국의 중국산 전력장비 배제(외산 장비 퇴출) 정책으로 국내 전력기기·변압기·전선 공급 확대 기대",
+          "confidence": "high"
+        },
+        {
+          "ticker": "112610",
+          "name": "씨에스윈드",
+          "change_pct": 29.83,
+          "specific_signal": "미국의 풍력발전 규제(금지) 완화·효력 상실 기대",
+          "confidence": "high"
+        },
+        {
+          "ticker": "229640",
+          "name": "LS에코에너지",
+          "change_pct": 9.38,
+          "specific_signal": "미국 대통령의 '외국산 전력장비 금지' 행정명령(탈중국화) — 북미 전력망·전력기기 공급망에서 국내 업체 수혜 기대",
+          "confidence": "high"
+        },
+        {
+          "ticker": "297090",
+          "name": "씨에스베어링",
+          "change_pct": 29.79,
+          "specific_signal": "미국의 풍력발전 규제 완화 기대(트럼프 행정부 관련 규제 후퇴 보도)로 씨에스윈드 등 풍력 관련주 강세·동반 급등",
+          "confidence": "medium"
+        },
+        {
+          "ticker": "372800",
+          "name": "아이티아이즈",
+          "change_pct": 11.19,
+          "specific_signal": "VPP(가상발전소) 기반 재생에너지 전력거래·제어 플랫폼 'EmpoGRID' 출시",
+          "confidence": "high"
+        }
+      ],
+      "candidates": [
+        {
+          "code": "015760",
+          "name": "한국전력",
+          "market": "KOSPI",
+          "marcap": 17461422894400,
+          "last_close": 33750,
+          "last_change_pct": -1.03,
+          "avg_abs_change_5d": 2.36,
+          "avg_value_5d_eok": 729.1,
+          "vol_surge": 1.04,
+          "value_surge": 1.05,
+          "close_5d_return": 4.01,
+          "risk_score": 2.66
         }
       ]
     },
@@ -22186,48 +22186,6 @@
       ]
     },
     {
-      "keyword": "첨단소재",
-      "risen_members": [
-        {
-          "ticker": "011170",
-          "name": "롯데케미칼",
-          "change_pct": 18.12,
-          "specific_signal": "롯데에너지머티리얼즈의 자회사 지분 90% 매각(매각대금 약 1,708억원)으로 고부가 동박(배터리 전류집전체) 확대 및 AI·반도체용 첨단소재에 투자 집중 방침",
-          "confidence": "high"
-        },
-        {
-          "ticker": "020150",
-          "name": "롯데에너지머티리얼즈",
-          "change_pct": 14.11,
-          "specific_signal": "자회사(에코월) 지분 90%를 1,708억 원에 매각해 비핵심 정리·포트폴리오 효율화, 동박(구리박)·첨단소재 사업에 집중한다는 구조개편 신호",
-          "confidence": "high"
-        },
-        {
-          "ticker": "368600",
-          "name": "아이씨에이치",
-          "change_pct": 12.07,
-          "specific_signal": "임시주주총회에서 '로봇 소재부품' 사업목적 추가 및 5대1 주식병합 가결(주식병합·신사업 진출), 기존의 글로벌 휴머노이드 로봇용 PU폼 납품 개시 보도와 결합된 공시성 모멘텀",
-          "confidence": "high"
-        }
-      ],
-      "candidates": [
-        {
-          "code": "056080",
-          "name": "유진로봇",
-          "market": "KOSDAQ",
-          "marcap": 319266308100,
-          "last_close": 12390,
-          "last_change_pct": 0.81,
-          "avg_abs_change_5d": 2.97,
-          "avg_value_5d_eok": 46.5,
-          "vol_surge": 1.42,
-          "value_surge": 1.33,
-          "close_5d_return": 12.23,
-          "risk_score": 5.25
-        }
-      ]
-    },
-    {
       "keyword": "효율화",
       "risen_members": [
         {
@@ -22266,6 +22224,48 @@
           "value_surge": 1.02,
           "close_5d_return": -1.24,
           "risk_score": 2.72
+        }
+      ]
+    },
+    {
+      "keyword": "첨단소재",
+      "risen_members": [
+        {
+          "ticker": "011170",
+          "name": "롯데케미칼",
+          "change_pct": 18.12,
+          "specific_signal": "롯데에너지머티리얼즈의 자회사 지분 90% 매각(매각대금 약 1,708억원)으로 고부가 동박(배터리 전류집전체) 확대 및 AI·반도체용 첨단소재에 투자 집중 방침",
+          "confidence": "high"
+        },
+        {
+          "ticker": "020150",
+          "name": "롯데에너지머티리얼즈",
+          "change_pct": 14.11,
+          "specific_signal": "자회사(에코월) 지분 90%를 1,708억 원에 매각해 비핵심 정리·포트폴리오 효율화, 동박(구리박)·첨단소재 사업에 집중한다는 구조개편 신호",
+          "confidence": "high"
+        },
+        {
+          "ticker": "368600",
+          "name": "아이씨에이치",
+          "change_pct": 12.07,
+          "specific_signal": "임시주주총회에서 '로봇 소재부품' 사업목적 추가 및 5대1 주식병합 가결(주식병합·신사업 진출), 기존의 글로벌 휴머노이드 로봇용 PU폼 납품 개시 보도와 결합된 공시성 모멘텀",
+          "confidence": "high"
+        }
+      ],
+      "candidates": [
+        {
+          "code": "056080",
+          "name": "유진로봇",
+          "market": "KOSDAQ",
+          "marcap": 319266308100,
+          "last_close": 12390,
+          "last_change_pct": 0.81,
+          "avg_abs_change_5d": 2.97,
+          "avg_value_5d_eok": 46.5,
+          "vol_surge": 1.42,
+          "value_surge": 1.33,
+          "close_5d_return": 12.23,
+          "risk_score": 5.25
         }
       ]
     },
@@ -22648,20 +22648,20 @@
       ]
     },
     {
-      "keyword": "인프라용",
+      "keyword": "스틸법",
       "risen_members": [
+        {
+          "ticker": "008420",
+          "name": "문배철강",
+          "change_pct": 4.33,
+          "specific_signal": "미·이란 종전 합의 및 '이란 재건(약 454조)' 기대 + 'K-스틸법' 시행으로 철강업종 전반에 재건 수요 기대감 고조",
+          "confidence": "medium"
+        },
         {
           "ticker": "058430",
           "name": "포스코스틸리온",
           "change_pct": 17.29,
           "specific_signal": "미·이란 종전 합의에 따른 중동 재건 기대 및 'K-스틸법' 시행 소식으로 호르무즈 우회 송유관 등 인프라용 강관 수주 기대 증대",
-          "confidence": "high"
-        },
-        {
-          "ticker": "071090",
-          "name": "하이스틸",
-          "change_pct": 8.31,
-          "specific_signal": "미-이란 종전 합의로 촉발된 대규모 이란 재건사업(보도상 약 454조원 규모) 기대감에 따른 건설·인프라용 철강 수요 증가 기대",
           "confidence": "high"
         },
         {
@@ -22690,20 +22690,20 @@
       ]
     },
     {
-      "keyword": "스틸법",
+      "keyword": "인프라용",
       "risen_members": [
-        {
-          "ticker": "008420",
-          "name": "문배철강",
-          "change_pct": 4.33,
-          "specific_signal": "미·이란 종전 합의 및 '이란 재건(약 454조)' 기대 + 'K-스틸법' 시행으로 철강업종 전반에 재건 수요 기대감 고조",
-          "confidence": "medium"
-        },
         {
           "ticker": "058430",
           "name": "포스코스틸리온",
           "change_pct": 17.29,
           "specific_signal": "미·이란 종전 합의에 따른 중동 재건 기대 및 'K-스틸법' 시행 소식으로 호르무즈 우회 송유관 등 인프라용 강관 수주 기대 증대",
+          "confidence": "high"
+        },
+        {
+          "ticker": "071090",
+          "name": "하이스틸",
+          "change_pct": 8.31,
+          "specific_signal": "미-이란 종전 합의로 촉발된 대규모 이란 재건사업(보도상 약 454조원 규모) 기대감에 따른 건설·인프라용 철강 수요 증가 기대",
           "confidence": "high"
         },
         {
@@ -23369,41 +23369,6 @@
       ]
     },
     {
-      "keyword": "식약처",
-      "risen_members": [
-        {
-          "ticker": "007390",
-          "name": "네이처셀",
-          "change_pct": 29.89,
-          "specific_signal": "법원, 식약처의 조인트스템 반려처분 취소 판결로 허가 재검토(재도전) 가능성 열림",
-          "confidence": "high"
-        },
-        {
-          "ticker": "462510",
-          "name": "라메디텍",
-          "change_pct": 29.81,
-          "specific_signal": "인체조직은행 식약처 허가",
-          "confidence": "high"
-        }
-      ],
-      "candidates": [
-        {
-          "code": "078160",
-          "name": "메디포스트",
-          "market": "KOSDAQ",
-          "marcap": 398318766480,
-          "last_close": 8900,
-          "last_change_pct": 0.56,
-          "avg_abs_change_5d": 1.42,
-          "avg_value_5d_eok": 2.8,
-          "vol_surge": 0.54,
-          "value_surge": 0.51,
-          "close_5d_return": 2.42,
-          "risk_score": 0.8
-        }
-      ]
-    },
-    {
       "keyword": "ECM",
       "risen_members": [
         {
@@ -23434,6 +23399,41 @@
           "vol_surge": 0.59,
           "value_surge": 0.56,
           "close_5d_return": -1.87,
+          "risk_score": 0.8
+        }
+      ]
+    },
+    {
+      "keyword": "식약처",
+      "risen_members": [
+        {
+          "ticker": "007390",
+          "name": "네이처셀",
+          "change_pct": 29.89,
+          "specific_signal": "법원, 식약처의 조인트스템 반려처분 취소 판결로 허가 재검토(재도전) 가능성 열림",
+          "confidence": "high"
+        },
+        {
+          "ticker": "462510",
+          "name": "라메디텍",
+          "change_pct": 29.81,
+          "specific_signal": "인체조직은행 식약처 허가",
+          "confidence": "high"
+        }
+      ],
+      "candidates": [
+        {
+          "code": "078160",
+          "name": "메디포스트",
+          "market": "KOSDAQ",
+          "marcap": 398318766480,
+          "last_close": 8900,
+          "last_change_pct": 0.56,
+          "avg_abs_change_5d": 1.42,
+          "avg_value_5d_eok": 2.8,
+          "vol_surge": 0.54,
+          "value_surge": 0.51,
+          "close_5d_return": 2.42,
           "risk_score": 0.8
         }
       ]
@@ -24034,7 +24034,7 @@
       ]
     },
     {
-      "keyword": "식약처의",
+      "keyword": "재검토",
       "risen_members": [
         {
           "ticker": "007390",
@@ -24044,11 +24044,11 @@
           "confidence": "high"
         },
         {
-          "ticker": "166480",
-          "name": "코아스템켐온",
-          "change_pct": 29.93,
-          "specific_signal": "식약처의 '뉴로나타-알' 조건부 품목허가(품목허가 변경) — 루게릭병(ALS) 적응증 관련 세계 최초 사례 보도",
-          "confidence": "high"
+          "ticker": "046210",
+          "name": "HLB파나진",
+          "change_pct": 30.0,
+          "specific_signal": "리보세라닙에 대한 'FDA 보류(허가 불발) 사유 일부 해소' 주장(시장에 확산)으로 허가 재검토·우려 완화 기대",
+          "confidence": "medium"
         }
       ],
       "candidates": [
@@ -24069,7 +24069,7 @@
       ]
     },
     {
-      "keyword": "재검토",
+      "keyword": "식약처의",
       "risen_members": [
         {
           "ticker": "007390",
@@ -24079,11 +24079,11 @@
           "confidence": "high"
         },
         {
-          "ticker": "046210",
-          "name": "HLB파나진",
-          "change_pct": 30.0,
-          "specific_signal": "리보세라닙에 대한 'FDA 보류(허가 불발) 사유 일부 해소' 주장(시장에 확산)으로 허가 재검토·우려 완화 기대",
-          "confidence": "medium"
+          "ticker": "166480",
+          "name": "코아스템켐온",
+          "change_pct": 29.93,
+          "specific_signal": "식약처의 '뉴로나타-알' 조건부 품목허가(품목허가 변경) — 루게릭병(ALS) 적응증 관련 세계 최초 사례 보도",
+          "confidence": "high"
         }
       ],
       "candidates": [
@@ -24944,7 +24944,7 @@
       ]
     },
     {
-      "keyword": "가맹점",
+      "keyword": "편의점",
       "risen_members": [
         {
           "ticker": "007070",
@@ -24954,10 +24954,10 @@
           "confidence": "high"
         },
         {
-          "ticker": "148250",
-          "name": "알엔투테크놀로지",
-          "change_pct": 13.03,
-          "specific_signal": "스테이블코인 기반 관광바우처 글로벌 결제 POC 추진 및 美 디지털자산 법인 설립",
+          "ticker": "439090",
+          "name": "마녀공장",
+          "change_pct": 12.28,
+          "specific_signal": "100억 규모 자사주 취득 신탁계약 공시(주주환원 기대)",
           "confidence": "high"
         }
       ],
@@ -24979,7 +24979,7 @@
       ]
     },
     {
-      "keyword": "편의점",
+      "keyword": "가맹점",
       "risen_members": [
         {
           "ticker": "007070",
@@ -24989,10 +24989,10 @@
           "confidence": "high"
         },
         {
-          "ticker": "439090",
-          "name": "마녀공장",
-          "change_pct": 12.28,
-          "specific_signal": "100억 규모 자사주 취득 신탁계약 공시(주주환원 기대)",
+          "ticker": "148250",
+          "name": "알엔투테크놀로지",
+          "change_pct": 13.03,
+          "specific_signal": "스테이블코인 기반 관광바우처 글로벌 결제 POC 추진 및 美 디지털자산 법인 설립",
           "confidence": "high"
         }
       ],
@@ -25469,14 +25469,14 @@
       ]
     },
     {
-      "keyword": "해외진출",
+      "keyword": "생산성",
       "risen_members": [
         {
-          "ticker": "001250",
-          "name": "GS글로벌",
-          "change_pct": 14.17,
-          "specific_signal": "일본 편집숍 '코스메키친' 입점 — K-뷰티 브랜드 3종 현지 공급(일본 유통 진출)",
-          "confidence": "high"
+          "ticker": "051910",
+          "name": "LG화학",
+          "change_pct": 6.69,
+          "specific_signal": "시장 수급·모멘텀 회복(원통형 캔 수요) 및 LG화학의 IT소재·석유화학 사업 성장 재가동 기사들이 겹치며 수급·밸류 재평가",
+          "confidence": "medium"
         },
         {
           "ticker": "109670",
@@ -25504,14 +25504,14 @@
       ]
     },
     {
-      "keyword": "생산성",
+      "keyword": "해외진출",
       "risen_members": [
         {
-          "ticker": "051910",
-          "name": "LG화학",
-          "change_pct": 6.69,
-          "specific_signal": "시장 수급·모멘텀 회복(원통형 캔 수요) 및 LG화학의 IT소재·석유화학 사업 성장 재가동 기사들이 겹치며 수급·밸류 재평가",
-          "confidence": "medium"
+          "ticker": "001250",
+          "name": "GS글로벌",
+          "change_pct": 14.17,
+          "specific_signal": "일본 편집숍 '코스메키친' 입점 — K-뷰티 브랜드 3종 현지 공급(일본 유통 진출)",
+          "confidence": "high"
         },
         {
           "ticker": "109670",
@@ -25644,13 +25644,13 @@
       ]
     },
     {
-      "keyword": "터미널",
+      "keyword": "기업공시",
       "risen_members": [
         {
-          "ticker": "018670",
-          "name": "SK가스",
-          "change_pct": 13.82,
-          "specific_signal": "중간현금배당(주당 2,000원) 결정(보도) 및 2분기 영업이익 개선 전망(원가·LPG 트레이딩 수익, 울산 GPS 관련 수혜)",
+          "ticker": "008470",
+          "name": "부스타",
+          "change_pct": 14.79,
+          "specific_signal": "1대1(100%) 무상증자 결정·주권매매거래 정지(무상증자 일정에 따른) 및 발행주식수 1,680만9,600주로 확대",
           "confidence": "high"
         },
         {
@@ -25679,13 +25679,13 @@
       ]
     },
     {
-      "keyword": "기업공시",
+      "keyword": "터미널",
       "risen_members": [
         {
-          "ticker": "008470",
-          "name": "부스타",
-          "change_pct": 14.79,
-          "specific_signal": "1대1(100%) 무상증자 결정·주권매매거래 정지(무상증자 일정에 따른) 및 발행주식수 1,680만9,600주로 확대",
+          "ticker": "018670",
+          "name": "SK가스",
+          "change_pct": 13.82,
+          "specific_signal": "중간현금배당(주당 2,000원) 결정(보도) 및 2분기 영업이익 개선 전망(원가·LPG 트레이딩 수익, 울산 GPS 관련 수혜)",
           "confidence": "high"
         },
         {
@@ -25749,20 +25749,20 @@
       ]
     },
     {
-      "keyword": "결합된",
+      "keyword": "보도된",
       "risen_members": [
+        {
+          "ticker": "039980",
+          "name": "폴라리스AI",
+          "change_pct": 29.99,
+          "specific_signal": "코스닥 전반의 외국인·기관 순매수에 따른 AI·로봇 관련주 동반 랠리(이날 보도된 '코스닥 외국인·기관 동반 매수'가 직접적 촉매)",
+          "confidence": "medium"
+        },
         {
           "ticker": "138360",
           "name": "앤로보틱스",
           "change_pct": 11.17,
           "specific_signal": "자기주식 42억원 규모 소각 결정(2026.07.10) — 유통주식 감소에 따른 주당가치 개선 기대, 기존(2026.07.02) 보도된 中 제휴를 통한 사족보행로봇 양산 추진과 결합된 모멘텀",
-          "confidence": "high"
-        },
-        {
-          "ticker": "368600",
-          "name": "아이씨에이치",
-          "change_pct": 12.07,
-          "specific_signal": "임시주주총회에서 '로봇 소재부품' 사업목적 추가 및 5대1 주식병합 가결(주식병합·신사업 진출), 기존의 글로벌 휴머노이드 로봇용 PU폼 납품 개시 보도와 결합된 공시성 모멘텀",
           "confidence": "high"
         }
       ],
@@ -25784,20 +25784,20 @@
       ]
     },
     {
-      "keyword": "보도된",
+      "keyword": "결합된",
       "risen_members": [
-        {
-          "ticker": "039980",
-          "name": "폴라리스AI",
-          "change_pct": 29.99,
-          "specific_signal": "코스닥 전반의 외국인·기관 순매수에 따른 AI·로봇 관련주 동반 랠리(이날 보도된 '코스닥 외국인·기관 동반 매수'가 직접적 촉매)",
-          "confidence": "medium"
-        },
         {
           "ticker": "138360",
           "name": "앤로보틱스",
           "change_pct": 11.17,
           "specific_signal": "자기주식 42억원 규모 소각 결정(2026.07.10) — 유통주식 감소에 따른 주당가치 개선 기대, 기존(2026.07.02) 보도된 中 제휴를 통한 사족보행로봇 양산 추진과 결합된 모멘텀",
+          "confidence": "high"
+        },
+        {
+          "ticker": "368600",
+          "name": "아이씨에이치",
+          "change_pct": 12.07,
+          "specific_signal": "임시주주총회에서 '로봇 소재부품' 사업목적 추가 및 5대1 주식병합 가결(주식병합·신사업 진출), 기존의 글로벌 휴머노이드 로봇용 PU폼 납품 개시 보도와 결합된 공시성 모멘텀",
           "confidence": "high"
         }
       ],
